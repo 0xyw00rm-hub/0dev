@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <circle cx="12" cy="8" r="4" fill="#ffc014"/>
+  <circle cx="5" cy="10" r="3" fill="#474752"/>
+  <circle cx="19" cy="10" r="3" fill="#474752"/>
+  <path d="M2 20C2 16.6863 4.68629 14 8 14H16C19.3137 14 22 16.6863 22 20V22H2V20Z" fill="#474752"/>
+  <path d="M6 20C6 17.7909 7.79086 16 10 16H14C16.2091 16 18 17.7909 18 20V22H6V20Z" fill="#ffc014"/>
+</svg>
+
+
